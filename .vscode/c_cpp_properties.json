@@ -1,0 +1,23 @@
+
+{
+    "configurations": [
+        {
+            "name": "Raylib-w64devkit",
+            "compilerPath": "C:/raylib/w64devkit/bin/gcc.exe",
+            "intelliSenseMode": "windows-gcc-x64",
+            "cStandard": "c11",
+            "cppStandard": "c++17",
+            "includePath": [
+                "${workspaceFolder}/**",
+                "C:/raylib/w64devkit/include",
+                "C:/raylib/raylib/src",
+                "C:/raylib/raylib/src/external",
+                "C:/raylib/raylib/src/external/glfw/include"
+            ],
+            "defines": [
+                "PLATFORM_DESKTOP"
+            ]
+        }
+    ],
+    "version": 4
+}

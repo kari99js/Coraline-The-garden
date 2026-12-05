@@ -1,0 +1,26 @@
+
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Raylib: Compilar y ejecutar C",
+            "type": "shell",
+            "command": "powershell",
+            "args": [
+                "-NoProfile",
+                "-Command",
+                "& 'C:\\raylib\\w64devkit\\bin\\gcc.exe' '${file}' -m64 -DPLATFORM_DESKTOP -IC:/raylib/w64devkit/include -IC:/raylib/raylib/src -IC:/raylib/raylib/examples/shaders -IC:/raylib/raylib/src/external -IC:/raylib/raylib/src/external/glfw/include -LC:/raylib/w64devkit/lib -lraylib -lopengl32 -lgdi32 -lwinmm -o '${fileDirname}\\${fileBasenameNoExtension}.exe'; if ($LASTEXITCODE -eq 0) { & '${fileDirname}\\${fileBasenameNoExtension}.exe' } else { exit $LASTEXITCODE }"
+            ],
+            "problemMatcher": [
+                "$gcc"
+            ],
+            "options": {
+                "cwd": "${fileDirname}"
+            },
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            }
+        }
+    ]
+}
