@@ -9,13 +9,13 @@
             "args": [
                 "-NoProfile",
                 "-Command",
-                "& 'C:\\raylib\\w64devkit\\bin\\gcc.exe' '${file}' -m64 -DPLATFORM_DESKTOP -IC:/raylib/w64devkit/include -IC:/raylib/raylib/src -IC:/raylib/raylib/examples/shaders -IC:/raylib/raylib/src/external -IC:/raylib/raylib/src/external/glfw/include -LC:/raylib/w64devkit/lib -lraylib -lopengl32 -lgdi32 -lwinmm -o '${fileDirname}\\${fileBasenameNoExtension}.exe'; if ($LASTEXITCODE -eq 0) { & '${fileDirname}\\${fileBasenameNoExtension}.exe' } else { exit $LASTEXITCODE }"
+                "& 'C:/raylib/w64devkit/bin/gcc.exe' src/principal.c src/villano/villano.c src/estructuras.c -o build/Coraline.exe -IC:/raylib/w64devkit/include -IC:/raylib/raylib/src -LC:/raylib/w64devkit/lib -lraylib -lopengl32 -lgdi32 -lwinmm -lm; if ($LASTEXITCODE -eq 0) { Write-Host '=== EJECUTANDO CORALINE ==='; & './build/Coraline.exe'; Write-Host '=== JUEGO FINALIZADO ===' }"
             ],
             "problemMatcher": [
                 "$gcc"
             ],
             "options": {
-                "cwd": "${fileDirname}"
+                "cwd": "${workspaceFolder}"
             },
             "group": {
                 "kind": "build",
